@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User vs User</title>
+  <link href="common.css" rel="stylesheet">
+</head>
+<body>
+  <div class="game-container">
+    <h2>👥 User vs User</h2>
+    <div id="nameInput">
+      <p>Enter Player Names:</p>
+      <input id="p1" placeholder="Player 1 Name">
+      <input id="p2" placeholder="Player 2 Name">
+      <button onclick="startGame('u2u')">Start Game</button>
+    </div>
+
+    <div id="gameArea" class="hidden">
+      <aside id="scoreboard"></aside>
+      <main>
+        <div id="board" class="board"></div>
+        <p id="turnInfo"></p>
+      </main>
+    </div>
+    <a href="home.html" class="back-btn">⬅ Back</a>
+  </div>
+  <script src="common.js"></script>
+</body>
+</html>
